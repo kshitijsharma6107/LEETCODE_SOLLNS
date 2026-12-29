@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 100 (16.0%)
+- **Completed:** 17 / 100 (17.0%)
 
 ---
 
@@ -81,7 +81,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Search a 2D Matrix
 - [ ] Search a 2D Matrix II
 - [ ] Search in Rotated Sorted Array
-- [ ] Find First and Last Position of Element in Sorted Array
+- [x] [Find First and Last Position of Element in Sorted Array](./C++/Medium/Find First and Last Position of Element in Sorted Array/)
 
 ### 📂 Graph & Trie
 - [x] [Number of Islands](./C++/Medium/200. Number of Islands/)
