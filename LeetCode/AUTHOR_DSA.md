@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 238 (4.6%)
+- **Completed:** 12 / 238 (5.0%)
 
 ---
 
@@ -130,7 +130,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Container With Most Water
 - [ ] 3Sum
 - [x] [Kth Largest Element in an Array](./C++/Medium/215. Kth Largest Element in an Array/)
-- [ ] Find the Duplicate Number
+- [x] [Find the Duplicate Number](./C++/Medium/287. Find the Duplicate Number/)
 - [ ] Next Greater Element I
 - [ ] Three Elements to Maximize Expression
 - [ ] K Multiplications
