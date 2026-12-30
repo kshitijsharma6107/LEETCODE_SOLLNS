@@ -21,7 +21,7 @@ public:
         if(first == -1)
             return {-1, -1};
 
-        start = first;
+        start = 0;
         end = nums.size() - 1;
         
         while(start<=end){
