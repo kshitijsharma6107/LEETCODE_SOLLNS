@@ -8,8 +8,8 @@
 Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect
 
 ### 🚀 Performance
-- **Runtime:** 44 ms
-- **Memory:** 69.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
