@@ -24,11 +24,10 @@ void precolatedown(int pos, vector<int>&heap,int size ){
     swap(heap[maxpos],heap[pos]);
     precolatedown(maxpos,heap,size);
 }
-void dodelete(vector<int>& heap) {
-    heap[0] = heap.back();
+void dodelete(vector <int> &heap, int size  ){
+    heap[0]=heap[size-1];
     heap.pop_back();
-    if (!heap.empty())
-        precolatedown(0, heap, heap.size());
+    precolatedown(0,heap,size);
 }
     int findKthLargest(vector<int>& nums, int k) {
         int n = nums.size();
@@ -36,7 +35,7 @@ void dodelete(vector<int>& heap) {
         precolatedown(i,nums,n);
        }
        for(int i = 1 ; i<k ;i++){
-        dodelete(nums);
+        dodelete(nums,n);
        }
      return nums[0];
         
